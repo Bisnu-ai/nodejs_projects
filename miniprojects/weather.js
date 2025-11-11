@@ -8,7 +8,7 @@ const rl = readline.createInterface({
   output: process.stdout,
 });
 
-const apiKey='85c6bf0510200cf30074a0c41794a32e'
+const apiKey=process.env.apikey;
 const BASE_URL="https://api.openweathermap.org/data/2.5/weather";
 
 

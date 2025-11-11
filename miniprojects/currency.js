@@ -6,7 +6,7 @@ const rl = readline.createInterface({
   input: process.stdin,
   output: process.stdout,
 });
-const apiKey = "39af518dcaac389551fea065";
+const apiKey = process.env.apikeyC;
 
 const url = `https://v6.exchangerate-api.com/v6/${apiKey}/latest/USD`;
 const convertCurrency=(amount,rate)=>{
