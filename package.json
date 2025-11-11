@@ -1,0 +1,18 @@
+{
+  "name": "thapa_node_js",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch server.js"
+  },
+  "dependencies": {
+    "assert": "^2.1.0",
+    "chalk": "^4.1.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
